@@ -2,8 +2,8 @@
 * [Label Printing Services](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#label-printing-services)
 * [Getting Started](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#getting-started)
   * [Selecting records](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#selecting-records)
+    * [Scan items](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#scan-items)
     * [Set](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#set)
-    * [Displayed records](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#sdisplayed-records)
     * [Select records](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#select-records)
 * [Settings](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#settings)
 * [Support and Issues](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#support-and-issues)
@@ -22,9 +22,13 @@ First, be sure the app is installed in your Alma instance. For instructions on h
 
 Once installed, you can open the SpineOMatic app within the Cloud Apps panel.
 ### Selecting records
+There are three ways to select records for which you want to print labels.
+#### Scan items
+Scan or key in item barcodes.
 #### Set
-#### Displayed records
+Select a saved set from the Alma set management functionality. To find a set, type some of the name of an "All titles" set and select it from the displayed options.
 #### Select records
+Perform a physical item search. SpineOMatic will recognize that Alma is displaying search results and will offer the option to print labels for all, or a selection, of the records displayed on the page. Click the checkbox next to the records for which you wish to print labels (or check the "select all" box at the top). You can paginate through records in Alma and use SpineOMatic to continue to add records to the label printing list.
 ## Settings
 
 ## Support and Issues
