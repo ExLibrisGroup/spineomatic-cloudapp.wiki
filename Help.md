@@ -4,7 +4,7 @@
 * [Support and Issues](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#support-and-issues)
 
 ## Introduction
-The [SpineOMatic Cloud App](https://developers.exlibrisgroup.com/appcenter/spineomatic-cloud-app/) is a next generation web-based version of the classic SpineOMatic Windows application originally written by Boston College Library Systems.  Subsequently taken over by Ex Libris, this next generation version begins to lay the foundation for rich label printing from within the Alma Cloud App Web Framework.
+The [SpineOMatic Cloud App](https://developers.exlibrisgroup.com/appcenter/spineomatic-cloud-app/) is a next generation web-based version of the classic SpineOMatic Windows application originally written by Boston College Library Systems.  Subsequently taken over by Ex Libris, this next generation version lays the foundation for rich label printing integrated into the Ex Libris platform as an [Ex Libris Cloud App](https://developers.exlibrisgroup.com/cloudapps/).
 
 ## Getting Started
 
