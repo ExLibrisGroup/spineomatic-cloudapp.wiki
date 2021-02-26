@@ -30,9 +30,11 @@ Scan or key in item barcodes.
 [[images/somscan.png]]
 #### Set
 Select a saved set from the Alma set management functionality. To find a set, type some of the name of a "physical items" set and select it from the displayed options.
+
 [[images/somset.png]]
 #### Select records
 Perform a physical item search. SpineOMatic will recognize that Alma is displaying search results and will offer the option to print labels for all, or a selection, of the records displayed on the page. Click the checkbox next to the records for which you wish to print labels (or check the "Check/Uncheck All" box at the top). You can paginate through records in Alma and use SpineOMatic to continue to add records to the label printing list.
+
 [[images/somselect.png]]
 ## Printing Labels
 Clicking the "Next" button will prompt the user to select a layout and a template to use when printing the labels. See ["Settings"](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#settings) for defining templates and layouts.   After selecting the layout and template, click the "Print ## labels" button to print the labels. The ## will be replaced with the number of labels you have selected for printing.
