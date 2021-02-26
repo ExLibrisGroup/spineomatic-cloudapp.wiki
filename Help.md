@@ -48,9 +48,11 @@ After clicking the "Print ## labels" button, a preview of the labels will displa
 [[images/somprint.png]]
 ## Settings
 SpineOMatic Cloud App offers options to customize how your labels are printed. To access the settings screen, click the icon next to the app name and click the wrench.
-When you are finished customizing the settings, click the _Save_ button at the top of the screen, then click _Back_ to return to the SpineOMatic app. 
+When you are finished customizing the settings, click the _Save_ button at the top of the screen, then click _Back_ to return to the SpineOMatic app.
+[[images/somsettings.png]] 
 ### Templates
 Templates define what gets printed on your labels. From the settings screen, click _Templates_ to manage your label content.  
+[[images/somtemplate0.png]]
 * To add a template, click the _plus sign_.  Supply a name for the template and click _OK_.
 * To edit an existing template, select the template from the _Select a template_ dropdown and click the _pencil_.  
 * To delete a template, select the template from the _Select a template_ dropdown and click the _trash can_.
@@ -65,6 +67,7 @@ Templates define what gets printed on your labels. From the settings screen, cli
 * _Barcode_ and _Call number_ have special formatting options available.  Click the _Barcode_ or _Call number_ dropdown to select any special formatting. 
 ### Layouts
 Layouts define the characteristics of the label sheets. From the settings screen, click _Layouts_ to manage your label layouts.  
+[[images/somlayout0.png]]
 * To add a layout, click the _plus sign_. Supply a name for layout and click _OK_.
 * To edit an existing layout, select the layout from the _Select a layout_ dropdown and click the _pencil_.  
 * To delete a layout, select the layout from the _Select a layout_ dropdown and click the _trash can_. 
@@ -75,6 +78,7 @@ Layouts define the characteristics of the label sheets. From the settings screen
 * Set the characteristics of the labels on the sheet
 ### Images
 Images allows you to upload images to be included in your [templates](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#templates).  
+[[images/somimage0.png]]
 * To add an image, click the _plus sign_.  
 * To replace an image, click the _replace_ icon under an image.  
 * To delete an image, click the _trash can_ under the image.
