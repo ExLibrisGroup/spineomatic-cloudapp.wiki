@@ -49,12 +49,12 @@ When you are finished customizing the settings, click the _Save_ button at the t
 ### Templates
 Templates define what gets printed on your labels. From the settings screen, click _Templates_ to manage your label content.  
 To add a template, click the _plus sign_.  
-To edit at existing template, select the template from the _Select a template_ dropdown and click the _pencil_.  
+To edit an existing template, select the template from the _Select a template_ dropdown and click the _pencil_.  
 To delete a template, select the template from the _Select a template_ dropdown and click the _trash can_.
 ### Layouts
 Layouts define the characteristics of the label sheets. From the settings screen, click _Layouts_ to manage your label layouts.  
 To add a layout, click the _plus sign_.  
-To edit at existing layout, select the layout from the _Select a layout_ dropdown and click the _pencil_.  
+To edit an existing layout, select the layout from the _Select a layout_ dropdown and click the _pencil_.  
 To delete a layout, select the layout from the _Select a layout_ dropdown and click the _trash can_. 
 ### Images
 Images allows you to upload images to be included in your [templates](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#templates).  
