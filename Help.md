@@ -14,10 +14,10 @@ The [SpineOMatic Cloud App](https://developers.exlibrisgroup.com/appcenter/spine
 
 ## Label Printing Services
 The SpineOMatic Cloud App provides the following functionality:
-* **Label Templates:**  specify fields and images to include in labels, some with special formatting options
-* **Label Layouts:**  specify label measurements and orientation
-* **Label Images:** upload images to be used in your label templates 
-* **Printing labels:**  from search results, scanned items, or saved sets
+* [Label Templates:](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#templates)  specify fields and images to include in labels, some with special formatting options
+* [Label Layouts:](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#layouts)  specify label measurements and orientation
+* [Label Images:](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#images)  upload images to be used in your label templates 
+* [Printing labels:] from search results, scanned items, or saved sets
 
 ## Getting Started
 First, be sure the app is installed in your Alma instance. For instructions on how to find and install Cloud Apps, see the Alma online help.
@@ -44,5 +44,8 @@ Clicking the "Next" button will prompt the user to select a layout and a templat
 After clicking the "Print ## labels" button, a preview of the labels will display, along with printer selection and printing options.
 [[images/somprint.png]]
 ## Settings
+### Templates
+### Layouts
+### Images
 ## Support and Issues
 If you need help with this app, you can open an [issue in Github](https://github.com/ExLibrisGroup/spineomatic-cloudapp/issues).
