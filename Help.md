@@ -51,12 +51,22 @@ SpineOMatic Cloud App offers options to customize how your labels are printed. T
 When you are finished customizing the settings, click the _Save_ button at the top of the screen, then click _Back_ to return to the SpineOMatic app. 
 ### Templates
 Templates define what gets printed on your labels. From the settings screen, click _Templates_ to manage your label content.  
-To add a template, click the _plus sign_.  
+To add a template, click the _plus sign_.  Supply a name for the template and click _OK_.
 To edit an existing template, select the template from the _Select a template_ dropdown and click the _pencil_.  
 To delete a template, select the template from the _Select a template_ dropdown and click the _trash can_.
+#### Add/Edit a Template
+Use the _Add field_ dropdown to select a field to include in the label. The field will be added at the cursor position in the _Label contents_ edit box.
+use the _Add image_ dropdown to select an image to include in the label. The image will be added at the cursor position in the _Label contents_ edit box.
+Highlight fields in the Label contents edit box, and use the **B** and _I_ icons in the toolbar to add bolding and/or italics. 
+Click the _..._ button for additional formatting options such as text alignment, font and font size, and text color.
+Click the _..._ button again to close the additional formatting tools.
+Custom text may be added to the label by positioning the cursor where you'd like the text to appear, then entering the text.
+To delete fields or custom text from the label, highlighting the field or text and press the delete key on the keyboard.
+
+_Barcode_ and _Call number_ have special formatting options available.  Click the _Barcode_ or _Call number_ dropdown to select any special formatting. 
 ### Layouts
 Layouts define the characteristics of the label sheets. From the settings screen, click _Layouts_ to manage your label layouts.  
-To add a layout, click the _plus sign_.  
+To add a layout, click the _plus sign_. Supply a name for layout and click _OK_.
 To edit an existing layout, select the layout from the _Select a layout_ dropdown and click the _pencil_.  
 To delete a layout, select the layout from the _Select a layout_ dropdown and click the _trash can_. 
 ### Images
