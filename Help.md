@@ -47,7 +47,7 @@ Clicking the "Next" button will prompt the user to select a layout and a templat
 After clicking the "Print ## labels" button, a preview of the labels will display, along with printer selection and printing options.
 [[images/somprint.png]]
 ## Settings
-SpineOMatic Cloud App offers options to customize how your labels are printed. To access the settings screen, click the icon next to the app name and click the wrench.
+SpineOMatic Cloud App offers options to customize how your labels are printed. To access the settings screen, click the icon next to the app name and click the wrench.  Click the _Expand_ (double horizontal arrows) icon to go full screen while working on your label settings. You will be able to see more options at one time with less scrolling.
 When you are finished customizing the settings, click the _Save_ button at the top of the screen, then click _Back_ to return to the SpineOMatic app.
 [[images/somsettings.png]] 
 ### Templates
