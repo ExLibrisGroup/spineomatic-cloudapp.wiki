@@ -36,6 +36,10 @@ Perform a physical item search. SpineOMatic will recognize that Alma is displayi
 [[images/somselect.png]]
 ## Printing Labels
 Clicking the "Next" button will prompt the user to select a layout and a template to use when printing the labels. See ["Settings"](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#settings) for defining templates and layouts.   After selecting the layout and template, click the "Print ## labels" button to print the labels. The ## will be replaced with the number of labels you have selected for printing.
+[[images/somreadytoprint.png]]
+
+After clicking the "Print ## labels" button, a preview of the labels will display, along with printer selection and printing options.
+[[images/somprint.png]]
 ## Settings
 ## Support and Issues
 If you need help with this app, you can open an [issue in Github](https://github.com/ExLibrisGroup/spineomatic-cloudapp/issues).
