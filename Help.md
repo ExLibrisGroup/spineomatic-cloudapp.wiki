@@ -17,7 +17,7 @@ The SpineOMatic Cloud App provides the following functionality:
 * [Label Templates:](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#templates)  specify fields and images to include in labels, some with special formatting options
 * [Label Layouts:](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#layouts)  specify label measurements and orientation
 * [Label Images:](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#images)  upload images to be used in your label templates 
-* [Printing labels:](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#printing-labels)  from search results, scanned items, or saved sets
+* [Printing Labels:](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#printing-labels)  from search results, scanned items, or saved sets
 
 ## Getting Started
 First, be sure the app is installed in your Alma instance. For instructions on how to find and install Cloud Apps, see the Alma online help.
@@ -38,14 +38,29 @@ Perform a physical item search. SpineOMatic will recognize that Alma is displayi
 
 [[images/somselect.png]]
 ## Printing Labels
-Clicking the "Next" button will prompt the user to select a layout and a template to use when printing the labels. See ["Settings"](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#settings) for defining templates and layouts.   After selecting the layout and template, click the "Print ## labels" button to print the labels. The ## will be replaced with the number of labels you have selected for printing.
+Clicking the "Next" button will prompt the user to select a layout and a template to use when printing the labels. See ["Settings"](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#settings) for defining templates and layouts. After selecting the layout and template, click the "Print ## labels" button to print the labels. The ## will be replaced with the number of labels you have selected for printing.
 [[images/somreadytoprint.png]]
 
 After clicking the "Print ## labels" button, a preview of the labels will display, along with printer selection and printing options.
 [[images/somprint.png]]
 ## Settings
+SpineOMatic Cloud App offers options to customize how your labels are printed. To access the settings screen, click the icon next to the app name and click the wrench.
+When you are finished customizing the settings, click the _Save_ button at the top of the screen, then click _Back_ to return to the SpineOMatic app. 
 ### Templates
+Templates define what gets printed on your labels. From the settings screen, click _Templates_ to manage your label content.  
+To add a template, click the _plus sign_.  
+To edit at existing template, select the template from the _Select a template_ dropdown and click the _pencil_.  
+To delete a template, select the template from the _Select a template_ dropdown and click the _trash can_.
 ### Layouts
+Layouts define the characteristics of the label sheets. From the settings screen, click _Layouts_ to manage your label layouts.  
+To add a layout, click the _plus sign_.  
+To edit at existing layout, select the layout from the _Select a layout_ dropdown and click the _pencil_.  
+To delete a layout, select the layout from the _Select a layout_ dropdown and click the _trash can_. 
 ### Images
+Images allows you to upload images to be included in your [templates](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#templates).  
+To add an image, click the _plus sign_.  
+To replace an image, click the _replace_ icon under an image.  
+To delete an image, click the _trash can_ under the image.
+To rename an image, click the _pencil_ next to the image name.
 ## Support and Issues
 If you need help with this app, you can open an [issue in Github](https://github.com/ExLibrisGroup/spineomatic-cloudapp/issues).
