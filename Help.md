@@ -16,6 +16,7 @@ The [SpineOMatic Cloud App](https://developers.exlibrisgroup.com/appcenter/spine
 The SpineOMatic Cloud App provides the following functionality:
 * **Label Templates:**  specify fields and images to include in labels, some with special formatting options
 * **Label Layouts:**  specify label measurements and orientation
+* **Label Images:** upload images to be used in your label templates 
 * **Printing labels:**  from search results, scanned items, or saved sets
 
 ## Getting Started
