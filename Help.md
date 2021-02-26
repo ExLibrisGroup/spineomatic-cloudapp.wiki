@@ -17,7 +17,7 @@ The SpineOMatic Cloud App provides the following functionality:
 * [Label Templates:](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#templates)  specify fields and images to include in labels, some with special formatting options
 * [Label Layouts:](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#layouts)  specify label measurements and orientation
 * [Label Images:](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#images)  upload images to be used in your label templates 
-* [Printing labels:] from search results, scanned items, or saved sets
+* [Printing labels:](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#printing-labels)  from search results, scanned items, or saved sets
 
 ## Getting Started
 First, be sure the app is installed in your Alma instance. For instructions on how to find and install Cloud Apps, see the Alma online help.
