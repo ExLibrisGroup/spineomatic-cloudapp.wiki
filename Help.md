@@ -7,6 +7,9 @@
     * [Select records](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#select-records)
 * [Printing Labels](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#printing-labels)
 * [Settings](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#settings)
+  * [Templates](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#templates)
+  * [Layouts](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#layouts)
+  * [Images](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#images)
 * [Support and Issues](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#support-and-issues)
 
 ## Introduction
