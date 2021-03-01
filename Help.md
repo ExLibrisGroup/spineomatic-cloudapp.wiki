@@ -68,7 +68,7 @@ Templates define what gets printed on your labels. From the settings screen, cli
 ### Layouts
 Layouts define the characteristics of the label sheets. From the settings screen, click _Layouts_ to manage your label layouts.  
 [[images/somlayout0.png]]
-* To add a layout, click the _plus sign_. Supply a name for the new layout, and click _OK_. You may optionally select an existing layout upon which to build your new layout.
+* To add a layout, click the _plus sign_. You may optionally select an existing layout upon which to build your new layout. Supply a name for the new layout, and click _OK_. 
 * To edit an existing layout, select the layout from the _Select a layout_ dropdown and click the _pencil_.  
 * To delete a layout, select the layout from the _Select a layout_ dropdown and click the _trash can_. 
 #### Add/Edit a Layout
