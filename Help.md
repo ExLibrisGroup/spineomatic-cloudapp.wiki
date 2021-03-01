@@ -73,9 +73,9 @@ Layouts define the characteristics of the label sheets. From the settings screen
 * To delete a layout, select the layout from the _Select a layout_ dropdown and click the _trash can_. 
 #### Add/Edit a Layout
 * Set the measurement units.
-* Set the characteristics of the label sheet
-* Set the orientation
-* Set the characteristics of the labels on the sheet
+* Set the characteristics of the label sheet.
+* Set the orientation.
+* Set the characteristics of the labels on the sheet.
 ### Images
 Images allows you to upload images to be included in your [templates](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#templates).  
 [[images/somimage0.png]]
