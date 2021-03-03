@@ -23,7 +23,7 @@ The SpineOMatic Cloud App provides the following functionality:
 * [Printing Labels:](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#printing-labels)  from search results, scanned items, or saved sets
 
 ## Getting Started
-First, be sure the app is installed in your Alma instance. For instructions on how to find and install Cloud Apps, see the Alma online help.
+First, be sure the app is installed in your Alma instance. For instructions on how to find and install Cloud Apps, see the Alma [online help](https://knowledge.exlibrisgroup.com/Alma/Product_Documentation/010Alma_Online_Help_(English)/050Administration/050Configuring_General_Alma_Functions/Configuring_Cloud_Apps).
 
 Once installed, you can open the SpineOMatic app within the Cloud Apps panel.
 ### Selecting records
