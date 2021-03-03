@@ -64,10 +64,12 @@ Templates define what gets printed on your labels. From the settings screen, cli
 * Click the _..._ button again to close the additional formatting tools.
 * Custom text may be added to the label by positioning the cursor where you'd like the text to appear, then entering the text.
 * To delete fields or custom text from the label, highlighting the field or text and press the delete key on the keyboard.
-* _Barcode_ has special formatting options available. Click the _Barcode_ dropdown to select any special formatting.
+* _Barcode_ has special formatting options available. Click the _Barcode_ dropdown to select any special formatting.<br/>
+[[images/sombarcode.png]]
   *  You may chose to show the barcode as a barcode and/or as a value on the printed label.
   *  You may also select a barcode encoding. Note that if your barcodes have letters (and not just numbers), do not choose _codabar_ as the encoding format, because that doesn’t support letters.
-* _Call number_ has special formatting options available. Click the _Call number_ dropdown to select any special formatting. 
+* _Call number_ has special formatting options available. Click the _Call number_ dropdown to select any special formatting.<br/>
+[[images/somcallnumber.png]]
   * You may include line breaks between the call number parts.
   * You may specify the line break identifier. The default is a single space.
 ### Layouts
