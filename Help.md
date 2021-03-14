@@ -70,7 +70,7 @@ Templates define what gets printed on your labels. From the settings screen, cli
   *  You may also select a barcode encoding. Note that if your barcodes have letters (and not just numbers), do not choose _codabar_ as the encoding format, because that doesn’t support letters.
 * _Call number_ has special formatting options available. Click the _Call number_ dropdown to select any special formatting.<br/>
 [[images/somcallnumber.png]]
-  * You may include line breaks between the call number parts.
+  * You may include line breaks between the call number parts. Call number parts are determined by the Call Number Parsing configuration in Alma (see the [online help](https://knowledge.exlibrisgroup.com/Alma/Product_Documentation/010Alma_Online_Help_(English)/Physical_Resource_Management/070_Configuring_Resource_Management/060_Configuring_Call_Number_Parsing_when_Printing_Labels) for more details).
   * You may specify the line break identifier. The default is a single space.
 ### Layouts
 Layouts define the characteristics of the label sheets. From the settings screen, click _Layouts_ to manage your label layouts.  
