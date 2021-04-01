@@ -26,36 +26,44 @@ The SpineOMatic Cloud App provides the following functionality:
 First, be sure the app is installed in your Alma instance. For instructions on how to find and install Cloud Apps, see the Alma [online help](https://knowledge.exlibrisgroup.com/Alma/Product_Documentation/010Alma_Online_Help_(English)/050Administration/050Configuring_General_Alma_Functions/Configuring_Cloud_Apps).
 
 Once installed, you can open the SpineOMatic app within the Cloud Apps panel.
+
 ### Selecting records
 There are three ways to select records for which you want to print labels.
+
 #### Scan items
 Scan or key in item barcodes.
 
 [[images/somscan.png]]
+
 #### Set
 Select a saved set from the Alma set management functionality. To find a set, type some of the name of a "physical items" set and select it from the displayed options.
 
 [[images/somset.png]]
+
 #### Select records
 Perform a physical item search. SpineOMatic will recognize that Alma is displaying search results and will offer the option to print labels for all, or a selection, of the records displayed on the page. Click the checkbox next to the records for which you wish to print labels (or check the "Check/Uncheck All" box at the top). You can paginate through records in Alma and use SpineOMatic to continue to add records to the label printing list.
 
 [[images/somselect.png]]
+
 ## Printing Labels
-Clicking the "Next" button will prompt the user to select a layout and a template to use when printing the labels. See ["Configuration"](#configuration) for defining templates and layouts. After selecting the layout and template, click the "Print ## labels" button to print the labels. The ## will be replaced with the number of labels you have selected for printing. You can also specify a number of slots to skip on the first page of labels for partially-used sheets.
+Clicking the "Next" button will prompt the user to select a layout and a template to use when printing the labels. See ["Configuration"](#configuration) for defining templates and layouts. After selecting the layout and template, click the "Print ## labels" button to print the labels. The ## will be replaced with the number of labels you have selected for printing. You can also specify a number of slots to skip on the first page of labels for partially-used sheets and whether to print the gridlines.
 [[images/somreadytoprint.png]]
 
 After clicking the "Print ## labels" button, a preview of the labels will display, along with printer selection and printing options.
 [[images/somprint.png]]
+
 ## Configuration
 SpineOMatic Cloud App offers options to customize how your labels are printed. To access the configuration screen, click the icon next to the app name and click the wrench.  Click the _Expand_ icon (double horizontal arrows) next to the pin icon) to go full screen while working on your label configuration. You will be able to see more options at one time with less scrolling.
 When you are finished customizing the configuration, click the _Save_ button at the top of the screen, then click _Back_ to return to the SpineOMatic app.<br/>
 [[images/somsettings.png]] 
+
 ### Templates
 Templates define what gets printed on your labels. From the configuration screen, click _Templates_ to manage your label content.  
 [[images/somtemplate0.png]]
 * To add a template, click the _plus sign_.  Supply a name for the template and click _OK_.
 * To edit an existing template, select the template from the _Select a template_ dropdown and click the _pencil_.  
 * To delete a template, select the template from the _Select a template_ dropdown and click the _trash can_.
+
 #### Add/Edit a Template
 * Use the _Add field_ dropdown to select a field to include in the label. The field will be added at the cursor position in the _Label contents_ edit box.
 * use the _Add image_ dropdown to select an image to include in the label. The image will be added at the cursor position in the _Label contents_ edit box.
@@ -72,17 +80,20 @@ Templates define what gets printed on your labels. From the configuration screen
 [[images/somcallnumber.png]]
   * You may include line breaks between the call number parts. Call number parts are determined by the Call Number Parsing configuration in Alma (see the [online help](https://knowledge.exlibrisgroup.com/Alma/Product_Documentation/010Alma_Online_Help_(English)/Physical_Resource_Management/070_Configuring_Resource_Management/060_Configuring_Call_Number_Parsing_when_Printing_Labels) for more details).
   * You may specify a custom call number parser if applicable.
+
 ### Layouts
 Layouts define the characteristics of the label sheets. From the configuration screen, click _Layouts_ to manage your label layouts.  
 [[images/somlayout0.png]]
 * To add a layout, click the _plus sign_. You may optionally select an existing layout upon which to build your new layout. Supply a name for the new layout, and click _OK_. 
 * To edit an existing layout, select the layout from the _Select a layout_ dropdown and click the _pencil_.  
 * To delete a layout, select the layout from the _Select a layout_ dropdown and click the _trash can_. 
+
 #### Add/Edit a Layout
 * Set the measurement units.
 * Set the characteristics of the label sheet.
 * Set the orientation.
 * Set the characteristics of the labels on the sheet.
+
 ### Images
 Images allows you to upload images to be included in your [templates](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#templates).  
 [[images/somimage0.png]]
@@ -90,5 +101,6 @@ Images allows you to upload images to be included in your [templates](https://gi
 * To replace an image, click the _replace_ icon under an image.  
 * To delete an image, click the _trash can_ under the image.
 * To rename an image, click the _pencil_ next to the image name.
+
 ## Support and Issues
 If you need help with this app, you can open an [issue in Github](https://github.com/ExLibrisGroup/spineomatic-cloudapp/issues).
