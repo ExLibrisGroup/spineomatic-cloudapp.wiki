@@ -31,7 +31,7 @@ Once installed, you can open the SpineOMatic app within the Cloud Apps panel.
 There are three ways to select records for which you want to print labels.
 
 #### Scan items
-Scan or key in item barcodes.
+Scan or key in item barcodes. To scan a file of barcodes, click the file icon and select a text file with each barcode on a separate line.
 
 [[images/somscan.png]]
 
