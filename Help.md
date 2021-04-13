@@ -46,7 +46,7 @@ Perform a physical item search. SpineOMatic will recognize that Alma is displayi
 [[images/somselect.png]]
 
 ## Printing Labels
-Clicking the "Next" button will prompt the user to select a layout and a template to use when printing the labels. See ["Configuration"](#configuration) for defining templates and layouts. After selecting the layout and template, click the "Print ## labels" button to print the labels. The ## will be replaced with the number of labels you have selected for printing. You can also specify a number of slots to skip on the first page of labels for partially-used sheets and whether to print the gridlines.
+Once you've selected the records for which you wish to print labels using one of the options above, click the "Next" button. You can then select a layout and a template to use when printing the labels. See ["Configuration"](#configuration) for defining templates and layouts. After selecting the layout and template, click the "Print ## labels" button to print the labels. The ## will be replaced with the number of labels you have selected for printing. You can also specify a number of slots to skip on the first page of labels for partially-used sheets and whether to print the gridlines.
 [[images/somreadytoprint.png]]
 
 After clicking the "Print ## labels" button, a preview of the labels will display, along with printer selection and printing options.
