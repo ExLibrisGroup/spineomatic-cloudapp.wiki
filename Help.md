@@ -53,7 +53,7 @@ After clicking the "Print ## labels" button, a preview of the labels will displa
 [[images/somprint.png]]
 
 ## Configuration
-SpineOMatic Cloud App offers options to customize how your labels are printed. To access the configuration screen, click the icon next to the app name and click the wrench.  Click the _Expand_ icon (double horizontal arrows) next to the pin icon) to go full screen while working on your label configuration. You will be able to see more options at one time with less scrolling.
+SpineOMatic Cloud App offers options to customize how your labels are printed. To access the configuration screen, you must have the General Administrator role in Alma. Click the icon next to the app name and click the wrench.  Click the _Expand_ icon (double horizontal arrows) next to the pin icon) to go full screen while working on your label configuration. You will be able to see more options at one time with less scrolling.
 When you are finished customizing the configuration, click the _Save_ button at the top of the screen, then click _Back_ to return to the SpineOMatic app.<br/>
 [[images/somsettings.png]] 
 
