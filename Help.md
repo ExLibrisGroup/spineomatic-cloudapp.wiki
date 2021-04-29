@@ -94,6 +94,10 @@ Layouts define the characteristics of the label sheets. From the configuration s
 * Set the orientation.
 * Set the characteristics of the labels on the sheet.
 
+The following shows how the various properties affect the layout on the page:
+[[images/layout-measurements.png]]
+
+
 ### Images
 Images allows you to upload images to be included in your [templates](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#templates).  
 [[images/somimage0.png]]
