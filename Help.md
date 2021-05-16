@@ -80,6 +80,18 @@ Templates define what gets printed on your labels. From the configuration screen
 [[images/somcallnumber.png]]
   * You may include line breaks between the call number parts. Call number parts are determined by the Call Number Parsing configuration in Alma (see the [online help](https://knowledge.exlibrisgroup.com/Alma/Product_Documentation/010Alma_Online_Help_(English)/Physical_Resource_Management/070_Configuring_Resource_Management/060_Configuring_Call_Number_Parsing_when_Printing_Labels) for more details).
   * You may specify a custom call number parser if applicable.
+* _Title_ has special formatting options available. Click the _Title_ dropdown to select any special formatting.<br/>
+[[images/somtitleoptions.png]]
+  * Specify the number of characters after which the title will be truncated
+* _Label prefixes_ can be specified by clicking on the  _Label prefixes_ dropdown. Label prefixes allow the addition of a string of text at the beginning of the label based on the item's library and location.<br/>
+[[images/somlabelprefixes.png]]
+  * Click on the _Add_ button to add a new label prefix.<br/>
+  [[images/somaddprefix.png]]
+    * Select the library from the auto-complete list.
+    * Optionally select the location. If no location is selected the prefix will match on any location for the specified library
+    * Enter the text of the prefix.
+  * To edit or delete a label prefix, click the appropriate icon.
+  * Label prefixes can be ordered by dragging and dropping them within the list. Order is important if you include prefixes with any location.
 
 ### Layouts
 Layouts define the characteristics of the label sheets. From the configuration screen, click _Layouts_ to manage your label layouts.  
