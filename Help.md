@@ -54,6 +54,7 @@ After clicking the "Print ## labels" button, a preview of the labels will displa
 
 ## Configuration
 SpineOMatic Cloud App offers options to customize how your labels are printed. To access the configuration screen, you must have the General Administrator role in Alma. Click the icon next to the app name and click the wrench.  Click the _Expand_ icon (double horizontal arrows) next to the pin icon) to go full screen while working on your label configuration. You will be able to see more options at one time with less scrolling.
+
 When you are finished customizing the configuration, click the _Save_ button at the top of the screen, then click _Back_ to return to the SpineOMatic app.<br/>
 [[images/somsettings.png]] 
 
@@ -83,7 +84,7 @@ Templates define what gets printed on your labels. From the configuration screen
 * _Title_ has special formatting options available. Click the _Title_ dropdown to select any special formatting.<br/>
 [[images/somtitleoptions.png]]
   * Specify the number of characters after which the title will be truncated
-* _Label prefixes_ can be specified by clicking on the  _Label prefixes_ dropdown. Label prefixes allow the addition of a string of text at the beginning of the label based on the item's library and location.<br/>
+* _Label prefixes_ can be specified by clicking on the  _Label prefixes_ dropdown. Label prefixes allow the addition of a string of text at the beginning of the label based on the item's library and location. After inserting the "Label prefix" field into the template, use the _Label prefixes_ area to configure the prefix mapping.<br/>
 [[images/somlabelprefixes.png]]
   * Click on the _Add_ button to add a new label prefix.<br/>
   [[images/somaddprefix.png]]
