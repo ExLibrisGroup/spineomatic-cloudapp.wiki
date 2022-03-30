@@ -135,9 +135,9 @@ You may use tables in the "Templates" to support combined spine/piece/pocket lab
 #### Define the template
 
 1. Using the "table" tool in the toolbar next to the "text color" tool, add a three column, single row table to the template.
-1. Set the width and height of the first column to 22mm and 35mm.
-1. Set the width and height of the second column to 7mm and 35mm.
-1. Set the width and height of the third column to 73 mm and 35mm.
+1. Using the "Cell properties" options, set the width and height of the first column in the row to 22mm and 35mm.
+1. Using the "Cell properties" options, set the width and height of the second column in the row to 7mm and 35mm.
+1. Using the "Cell properties" options, set the width and height of the third column in the row to 73 mm and 35mm.
 1. Add the fields for the spine label in the first column.
 1. Leave the second column empty; this serves as the gap between the two labels.
 1. Add the fields for the piece/pocket label in the third column.
