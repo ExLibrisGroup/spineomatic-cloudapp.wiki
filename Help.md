@@ -95,6 +95,8 @@ Templates define what gets printed on your labels. From the configuration screen
   * To edit or delete a label prefix, click the appropriate icon.
   * Label prefixes can be ordered by dragging and dropping them within the list. Order is important if you include prefixes with any location.
 * _Copy number_ has special formatting options available. Click the _Copy number_ dropdown to select any special formatting. These options apply if the holdings_data.copy_id field is included in the template.<br/>
+![copynumber](https://user-images.githubusercontent.com/45852490/191841847-67b8834d-f1fe-410a-8eae-97ef340a117e.png)
+
   * You may specify a label for the copy number.
   * You may specify a comma separated list of copy numbers to exclude from printing on the label.
 
