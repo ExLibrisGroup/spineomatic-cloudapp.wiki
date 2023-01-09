@@ -83,6 +83,8 @@ Templates define what gets printed on your labels. From the configuration screen
   * You may include line breaks between the call number parts. Call number parts are determined by the Call Number Parsing configuration in Alma (see the [online help](https://knowledge.exlibrisgroup.com/Alma/Product_Documentation/010Alma_Online_Help_(English)/Physical_Resource_Management/070_Configuring_Resource_Management/060_Configuring_Call_Number_Parsing_when_Printing_Labels) for more details).
   * If you include line breaks between call number parts, you may also specify the maximum number of call number parts to print.
   * You may specify a custom call number parser if applicable.
+  * You may opt to hide the decimal in the cutter. The decimal character may be specified but will default to '.' if not set.
+  * You may specify strings to remove from the call number. Strings to remove should be separated by a blank character.
 * _Title_ has special formatting options available. Click the _Title_ dropdown to select any special formatting.<br/>
 [[images/somtitleoptions.png]]
   * Specify the number of characters after which the title will be truncated
