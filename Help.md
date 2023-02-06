@@ -102,7 +102,8 @@ Templates define what gets printed on your labels. From the configuration screen
 
   * You may specify a label for the copy number.
   * You may specify a comma separated list of copy numbers to exclude from printing on the label.
-
+* _Description (issue level description)_ has special formatting options available. Click the _Description_ dropdown to select any special formatting. These options apply if the item_data.description field is included in the template.<br/>
+  * You may include line breaks between the description parts.
 ### Layouts
 Layouts define the characteristics of the label sheets. From the configuration screen, click _Layouts_ to manage your label layouts.  
 [[images/somlayout0.png]]
