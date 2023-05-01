@@ -107,6 +107,7 @@ Templates define what gets printed on your labels. From the configuration screen
   * You may specify the preferred character to separate the parts in the chosen date format.
 * _Description (issue level description)_ has special formatting options available. Click the _Description_ dropdown to select any special formatting. These options apply if the item_data.description field is included in the template.<br/>
   * You may include line breaks between the description parts.
+* The _Keep label spacing when field empty_ option retains any horizontal spacing in the label if a row's field has no value.
 ### Layouts
 Layouts define the characteristics of the label sheets. From the configuration screen, click _Layouts_ to manage your label layouts.  
 [[images/somlayout0.png]]
