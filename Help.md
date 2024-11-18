@@ -175,6 +175,17 @@ You may use tables in the "Templates" to support combined spine/piece/pocket lab
 1. Save the layout.
 
 Then use the new template and layout to print your labels.
+## Troubleshooting Tips
+If your printed labels don't match the settings you included in your layout, please check the printer's settings. Pay particular attention to any paper size, margin, or borderless printing settings. You may need to experiment with the settings to get the desired label printing results.
+### In Windows:
+* Select "Settings -> Devices -> Printers & scanners".
+* Select the printer, then click "Manage".
+* Check the "Printer properties" and "Printing preferences" links for settings which may impact label printing layouts.
+### In MacOS:
+* Open the "System Settings" application.
+* Click "Printers & Scanners".
+* Click the printer in the list of printers.
+* Check any settings displayed.
 
 ## Support and Issues
 If you need help with this app, you can open an [issue in Github](https://github.com/ExLibrisGroup/spineomatic-cloudapp/issues).
