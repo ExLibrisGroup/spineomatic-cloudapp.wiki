@@ -11,6 +11,7 @@
   * [Layouts](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#layouts)
   * [Images](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#images)
   * [Printing Adjoining Labels](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#printing-adjoining-labels)
+* [Troubleshooting Tips](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#troubleshooting-tips)
 * [Support and Issues](https://github.com/ExLibrisGroup/spineomatic-cloudapp/wiki/Help#support-and-issues)
 
 ## Introduction
